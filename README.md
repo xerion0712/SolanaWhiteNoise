@@ -1,7 +1,22 @@
-# WhiteNoise-For-Sol
-The implementation of privacy p2p network protocol for Solana ecosystem in Rust.
+# SolanaWhiteNoise
 
-WhiteNoise-For-Sol constructs a p2p privacy network library, it makes Solana more convenient to connect to the Evanesco Layer0 Network for data transmission. 
-The Evanesco Layer0 Network uses the WhiteNoise network protocol, through multi-hop links, traffic obfuscation and advanced cryptography technology, to ensure the privacy of upper-layer applications in all aspects.
-After Solana accesses the Evanesco network through this library, it will obtain smooth data transmission capabilities and superior network privacy. 
-Users and DApps are also able to participate in Solana ecosystem with better secure and privacy protection.
+A Rust library implementing a privacy-focused peer-to-peer (P2P) network protocol for the Solana ecosystem.
+
+This library allows Solana nodes and applications to connect to the Evanesco Layer0 Network for secure and private data transmission. Using the WhiteNoise protocol, it provides multi-hop routing, traffic obfuscation, and advanced cryptographic techniques to protect the privacy of applications and users within the Solana ecosystem.
+
+---
+
+## Features
+- Privacy-preserving P2P network protocol  
+- Multi-hop communication for enhanced anonymity  
+- Traffic obfuscation to prevent network analysis  
+- Secure integration with the Evanesco Layer0 Network  
+- Optimized for Solana DApps and ecosystem participants  
+
+---
+
+## Installation
+Clone the repository:
+```bash
+git clone https://github.com/xerion0712/solana-white-noise.git
+cd solanawhitenoise
